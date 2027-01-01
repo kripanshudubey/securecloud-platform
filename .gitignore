@@ -1,0 +1,45 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Cloud and local credentials
+.env
+.env.*
+!.env.example
+.aws/
+.kube/
+*.pem
+*.key
+secrets/
+credentials/
+
+# Application / tooling
+node_modules/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+dist/
+build/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local evidence and scratch output
+artifacts/private/
+evidence/private/
+*.log
